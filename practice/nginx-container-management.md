@@ -15,7 +15,7 @@ docker images
 ## 3. Create and Run Nginx Container
 
 ```bash
-docker run -d --name my-nginx -p 8080:80 nginx
+docker run -d --name web1 -p 8080:80 nginx
 ```
 
 **Explanation:**
@@ -39,31 +39,31 @@ http://localhost:8080
 ## 6. View Container Logs
 
 ```bash
-docker logs my-nginx
+docker logs web1
 ```
 
 ## 7. Stop Container
 
 ```bash
-docker stop my-nginx
+docker stop web1
 ```
 
 ## 8. Start Container
 
 ```bash
-docker start my-nginx
+docker start web1
 ```
 
 ## 9. Restart Container
 
 ```bash
-docker restart my-nginx
+docker restart web1
 ```
 
 ## 10. Access Container
 
 ```bash
-docker exec -it my-nginx bash
+docker exec -it web1 bash
 ```
 
 Exit the container:
@@ -75,14 +75,14 @@ exit
 ## 11. Inspect Container
 
 ```bash
-docker inspect my-nginx
+docker inspect web1
 ```
 
 ## 12. Remove Container
 
 ```bash
-docker stop my-nginx
-docker rm my-nginx
+docker stop web1
+docker rm web1
 ```
 
 ## 13. Remove Nginx Image
